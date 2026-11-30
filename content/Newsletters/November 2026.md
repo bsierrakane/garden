@@ -7,7 +7,7 @@ description: Month 2! Thanks for reading :)
 date: 2026-11-30
 ---
 A Spanish excursion and English Thanksgiving. Bit of a long one.
-_edited XXX GMT November 30th_
+_edited 10:22 GMT November 30th_
 
 ---
 

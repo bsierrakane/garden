@@ -3,10 +3,7 @@ title: welcome to my garden 🌾
 ---
 ![[header.png]]
 
-Check out some evergreen projects of mine:
-- My monthly #newsletter while I'm away in London
-- [[Shelf]] for reads and recs
-- [[Something to do in every city I've visited]]
+<< Check out my newsletter!
 
 ---
 
