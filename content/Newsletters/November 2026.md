@@ -60,7 +60,7 @@ While it was hard to leave Barcelona, it was easy to return to London. For the f
 
 I was really heartened by how excited everyone was to celebrate Thanksgiving. It wasn't a concession to appease me, and there was a lot of enthusiasm around trying authentic Americana like *casserole* and *mac and cheese.* I managed a 5 kilo bird that people went back for second and third plates of; I think I put my best foot forward.
 
-> [!info] 
+> [!info] What's for dinner?
 > # Menu
 > * 🦃 Turkey — yours truly
 > * 🥦 Cauliflower au gratin — see above
@@ -77,7 +77,7 @@ I was really heartened by how excited everyone was to celebrate Thanksgiving. It
 
 ![thanksgiving](27175.png)
 
-I'm pretty grateful to have hit my stride and be welcomed to London by all of these darling people. It's probably difficult to imagine that I'm getting work done in the midst of all of this, But you don't want to hear about the 8 hours I spend troubleshooting my code or reading papers every day.
+I'm pretty grateful to have hit my stride and be welcomed to London by all of these darling people. It's probably difficult to imagine that I'm getting work done in the midst of all of this, but you don't want to hear about the time I spend troubleshooting my code or reading papers every day. It's far more dull in writing :)
 
 ---
 ## Reads
@@ -90,6 +90,7 @@ I'm pretty grateful to have hit my stride and be welcomed to London by all of th
 
 * I screwed up my count last month, so this number is reflective of two new titles in November — *Sunburn* and *The Haunting of Hill House* — and one forgotten read from July, *And Then There Were None*. It's probably no coincidence that I left out ATTWN when I was tallying; I respect its status as a classic, but loathed reading it. On the other hand, Hill House was a very enjoyable haunted house story. You're never really quite sure whether to put your faith in the psychological or the paranormal, and its characters read charmingly modern for their time.
 
+> [!Quote]    
 > *"Don't do it, Eleanor told the little girl; insist on your cup of stars; once they have trapped you into being like everyone else you will never see your cup of stars again; don't do it; and the little girl glanced at her, and smiled a little subtle, dimpling, wholly comprehending smile, and shook her head stubbornly at the glass. Brave girl, Eleanor thought; wise, brave girl.*”
 > ― Shirley Jackson, [The Haunting of Hill House](https://www.goodreads.com/work/quotes/3627)
 
@@ -98,7 +99,7 @@ I'm pretty grateful to have hit my stride and be welcomed to London by all of th
 ---
 
 Finally, I want to share a piece of good news...
-### My [literature review]([10.1093/emph/eoag026](https://doi.org/10.1093/emph/eoag026)) has finally been published in Oxford EMPH!
+### My [literature review](https://doi.org/10.1093/emph/eoag026) has finally been published in Oxford EMPH!
 It's been in the publication pipeline nearly a year, and I'm glad to see it almost out.
 
 On that note, I leave you. See you for Christmas!
