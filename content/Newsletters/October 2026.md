@@ -63,7 +63,7 @@ Next month: Barcelona! Thanksgiving!
 ### Reads
 - In anticipation of the new Hunger Games movie coming out this month, I've reread the original trilogy and prequels both. With plenty of time to read on the bus, I devoured them over the course of just a few days. After weeks — months, really — trying to get through Catch-22, it was a necessary catalyst to start me reading again. I'm onto the Haunting of Hill House for lab book club; Dune may be next. I'm happy to say that I also exceeded my goal to read 12 books in 2026 last month!
 
-> [!success]
+> [!success] 📕 Reading log
 > # 15 books read this year
 > #### ▓▓▓▓▓▓▓▓▓▓▓▓ 12/12 | ▓▓▓░░░ stretch goal: 18
 > **2** in progress | **1** did not finish
@@ -82,6 +82,5 @@ Love ya,
 [^1]: I keep having funny interactions where people will say things like, "Oh, you'll have to meet Josh — he's an American too" and I meet Josh and he's from Boston. We have practically no more in common than I do with a Londoner. It's either this, or "Phoenix? That's where Bella from Twilight is from!" Times I've had this said to me: 3 (and counting)
 
 [^3]: In the lobby hung a monotype of Hannah Fry: a mathematician, BBC personality, and cohost to my current favorite podcast, [The Rest is Science](https://www.youtube.com/@TheRestIsScience) with Michael Stevens of Vsauce fame. She's my GOAT, and I had no idea she was a Fellow — [recently inducted at that](https://royalsociety.org/news/2025/12/hannah-fry-portrait-sky-arts-portrait-artist-of-the-year/)!
-
 
 [^4]: The Centre for Cancer Drug Discovery (CCDD) was a £75 million dollar investment that opened in 2020.
