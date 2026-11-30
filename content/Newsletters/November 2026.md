@@ -1,6 +1,6 @@
 ---
 title: November 2026
-draft: "true"
+draft: "false"
 tags:
 quartz-properties: "false"
 description: Month 2! Thanks for reading :)
